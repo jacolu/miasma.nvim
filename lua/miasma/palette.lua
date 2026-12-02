@@ -1,6 +1,6 @@
 return {
-  fg           = "#d7c483",
-  fg_gray      = "#c2c2b0",
+  fg           = "#b2b28d",
+  fg_special   = "#d7c483",
   bg           = "#1c1c1c",
   black        = "#000000",
   black_green  = "#242d1d",
