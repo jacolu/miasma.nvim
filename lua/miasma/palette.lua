@@ -1,5 +1,5 @@
 return {
-  fg           = "#b2b28d",
+  fg           = "#c6c6b1",
   fg_special   = "#d7c483",
   bg           = "#1c1c1c",
   black        = "#000000",
